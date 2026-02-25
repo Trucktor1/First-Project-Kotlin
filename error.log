@@ -1,0 +1,4 @@
+2026-02-25 17:26:43 - Ошибка при загрузке из файла: Unrecognized field "formattedDate" (class data.Task), not marked as ignorable (7 known properties: "done", "priority", "title", "id", "description", "createdAt", "isDone"])
+ at [Source: (File); line: 1, column: 205] (through reference chain: java.util.ArrayList[0]->data.Task["formattedDate"])
+2026-02-25 17:27:39 - Ошибка при загрузке из файла: Unrecognized field "formattedDate" (class data.Task), not marked as ignorable (7 known properties: "done", "priority", "title", "id", "description", "createdAt", "isDone"])
+ at [Source: (File); line: 1, column: 205] (through reference chain: java.util.ArrayList[0]->data.Task["formattedDate"])
